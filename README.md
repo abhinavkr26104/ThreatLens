@@ -183,9 +183,4 @@ Start a conversation from the dashboard and choose from:
 - Ask a custom question
 
 ---
-
-## Environment Variables
-
-| Variable | Description |
-|---|---|
-| `DATABASE_URL` | PostgreSQL connection string |
+s
